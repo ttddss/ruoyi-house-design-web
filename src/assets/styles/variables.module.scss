@@ -1,0 +1,153 @@
+// base color
+$blue: #324157;
+$light-blue: #3A71A8;
+$red: #C03639;
+$pink: #E65D6E;
+$green: #30B08F;
+$tiffany: #4AB7BD;
+$yellow: #FEC171;
+$panGreen: #30B08F;
+
+// 默认菜单主题风格（默认）
+//$base-primary-color: #f30213;
+$base-primary-color: #23c993;
+//$base-primary-color: rgb(35, 201, 147);
+// 菜单项字体颜色
+$base-menu-color: #fff;
+// 菜单项选中后字体颜色
+$base-menu-color-active: #fff;
+// 菜单项悬浮字体颜色
+$base-menu-color-hover: #fff;
+// 菜单项背景颜色
+$base-menu-background: #31485f;
+// 菜单项悬浮背景颜色
+$base-menu-background-hover: #1abb9b;
+// 菜单项选中背景颜色
+$base-menu-background-active: #1abb9b;
+// 搜索框选中边框颜色
+$base-search-input-focus-border-color: #1abb9b;
+// 搜索框按钮背景颜色
+$base-search-btn-bg-color: #cacfd2;
+// 搜索框按钮字体颜色
+$base-search-btn-color: white;
+// 搜索框按钮悬浮字体颜色
+$base-search-btn-hover-color: #1abb9b;
+// 搜索框按钮悬浮背景颜色
+$base-search-btn-hover-bg-color: #c2c6c9;
+$base-logo-title-color: #ffffff;
+
+$base-menu-light-color: rgba(0, 0, 0, 0.7);
+$base-menu-light-background: #ffffff;
+$base-logo-light-title-color: #001529;
+
+$base-sub-menu-background: #fdfdfe;
+$base-sub-menu-hover: #1abb9b;
+
+// 亮色菜单主题风格
+$theme-light-primary-color: #f30213;
+$theme-light-menu-color: #222222;
+$theme-light-menu-color-active: $theme-light-primary-color;
+$theme-light-menu-color-hover: #fff;
+$theme-light-menu-background: #fff;
+// 菜单项悬浮背景颜色
+$theme-light-menu-background-hover: $theme-light-primary-color;
+// 菜单项选中背景颜色
+$theme-light-menu-background-active: $theme-light-primary-color;
+// 搜索框选中边框颜色
+$theme-light-search-input-focus-border-color: #1abb9b;
+// 搜索框按钮背景颜色
+$theme-light-search-btn-bg-color: #cacfd2;
+// 搜索框按钮字体颜色
+$theme-light-search-btn-color: white;
+// 搜索框按钮悬浮字体颜色
+$theme-light-search-btn-hover-color: white;
+// 搜索框按钮悬浮背景颜色
+$theme-light-search-btn-hover-bg-color: #c2c6c9;
+
+//$base-menu-color: #bfcbd9;
+//$base-menu-color-active: #f4f4f5;
+//$base-menu-background: #304156;
+//$base-logo-title-color: #ffffff;
+//
+//$base-menu-light-color: rgba(0, 0, 0, 0.7);
+//$base-menu-light-background: #ffffff;
+//$base-logo-light-title-color: #001529;
+//
+//$base-sub-menu-background: #1f2d3d;
+//$base-sub-menu-hover: #001528;
+
+// 自定义暗色菜单风格
+/**
+$base-menu-color:hsla(0,0%,100%,.65);
+$base-menu-color-active:#fff;
+$base-menu-background:#001529;
+$base-logo-title-color: #ffffff;
+
+$base-menu-light-color:rgba(0,0,0,.70);
+$base-menu-light-background:#ffffff;
+$base-logo-light-title-color: #001529;
+
+$base-sub-menu-background:#000c17;
+$base-sub-menu-hover:#001528;
+*/
+
+$--color-primary: #409EFF;
+$--color-success: #67C23A;
+$--color-warning: #E6A23C;
+$--color-danger: #F56C6C;
+$--color-info: #909399;
+
+$base-sidebar-width: 200px;
+$base-top-nav-width: 80%;
+$base-top-logo-search-width: 80%;
+$base-page-width: 1200px;
+
+// the :export directive is the magic sauce for webpack
+// https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass
+:export {
+
+  menuColor: $base-menu-color;
+  menuLightColor: $base-menu-light-color;
+  menuColorActive: $base-menu-color-active;
+  menuBackground: $base-menu-background;
+  menuLightBackground: $base-menu-light-background;
+  subMenuBackground: $base-sub-menu-background;
+  subMenuHover: $base-sub-menu-hover;
+  sideBarWidth: $base-sidebar-width;
+  logoTitleColor: $base-logo-title-color;
+  logoLightTitleColor: $base-logo-light-title-color;
+  primaryColor: $--color-primary;
+  successColor: $--color-success;
+  dangerColor: $--color-danger;
+  infoColor: $--color-info;
+  warningColor: $--color-warning;
+
+  // 暗黑主题皮肤(默认)
+  theme-dark-primary-color: $base-primary-color;
+  theme-dark-menu-color: $base-menu-color;
+  theme-dark-menu-active-color: $base-menu-color-active;
+  theme-dark-menu-hover-color: $base-menu-color-hover;
+  theme-dark-menu-background: $base-menu-background;
+  theme-dark-menu-hover-backgroud: $base-menu-background-hover;
+  theme-dark-menu-active-backgroud: $base-menu-background-active;
+  theme-dark-search-input-focus-border-color: $base-search-input-focus-border-color;
+  theme-dark-search-btn-bg-color: $base-search-btn-bg-color;
+  theme-dark-search-btn-hover-bg-color: $base-search-btn-hover-bg-color;
+  theme-dark-search-btn-color: $theme-light-search-btn-color;
+  theme-dark-search-btn-hover-color: $base-search-btn-hover-color;
+
+  // 明亮主题皮肤
+  theme-light-primary-color: $base-primary-color;
+  theme-light-menu-color: $theme-light-menu-color;
+  theme-light-menu-active-color: $theme-light-menu-color-active;
+  theme-light-menu-hover-color: $theme-light-menu-color-hover;
+  theme-light-menu-background: $theme-light-menu-background;
+  theme-light-menu-hover-backgroud: $theme-light-menu-background-hover;
+  theme-light-menu-active-backgroud: $theme-light-menu-background-active;
+  theme-light-search-input-focus-border-color: $theme-light-search-input-focus-border-color;
+  theme-light-search-btn-bg-color: $theme-light-search-btn-bg-color;
+  theme-light-search-btn-hover-bg-color: $theme-light-search-btn-hover-bg-color;
+  theme-light-search-btn-color: $theme-light-search-btn-color;
+  theme-light-search-btn-hover-color: $theme-light-search-btn-hover-color;
+
+}
